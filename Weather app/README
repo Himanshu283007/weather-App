@@ -1,0 +1,29 @@
+# 🌦 Weather Applications (Python)
+
+A collection of weather applications built using Python.
+
+## Projects Included
+
+### 🖥 Desktop Weather App (Tkinter)
+- Real-time weather
+- Dynamic UI
+- Forecast support
+
+### 🌐 Web Weather App (Flask)
+- City-based search
+- REST API integration
+- Responsive UI
+
+## Technologies
+- Python
+- Tkinter
+- Flask
+- REST APIs
+- OpenWeather API
+
+## Screenshots
+![Desktop](screenshots/desktop_app.png)
+![Web](screenshots/web_app.png)
+
+## Author
+Himanshu Rajput
